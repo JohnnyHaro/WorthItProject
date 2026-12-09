@@ -8,7 +8,7 @@ WorthIt is a CPSC 362 web app that helps you see how a potential purchase affect
 Accept the GitHub invitation for this private repository, then clone WorthIt with GitHub Desktop or in a terminal:
 
 
-git clone [https://github.com/JohnnyHaro/WorthIt-Simplified.git](https://github.com/JohnnyHaro/WorthIt-Simplified.git)
+git clone [https://github.com/JohnnyHaro/WorthItProject.git](https://github.com/JohnnyHaro/WorthItProject.git)
 cd WorthIt
 
 ## MacOS
