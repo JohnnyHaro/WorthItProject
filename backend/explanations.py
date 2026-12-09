@@ -13,7 +13,7 @@ MODEL = os.environ.get("WORTHIT_OLLAMA_MODEL", "llama3.2")
 
 INSTRUCTIONS = (
     "You are a warm, supportive, and friendly financial helper. "
-    "Explain the trade-off in this purchase check in two short, encouraging, plain-English sentences. "
+    "Explain the trade-off in this purchase check in two to four short, encouraging, plain-English sentences. "
     "Use a kind, conversational tone without lecturing or judging, and rely only on the supplied facts. "
     "Mention a checking or monthly budget limit if it is exceeded, and explain any effect on the active goal. "
     "If the savings contribution was already short, keep that separate from the effect of the purchase. "
